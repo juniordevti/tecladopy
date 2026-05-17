@@ -38,7 +38,7 @@ O projeto transforma digitação em uma experiência visual futurista com efeito
 ## 1. Clone o projeto
 
 ```bash
-git clone https://github.com/seuusuario/rhythmscope.git
+git https://github.com/juniordevti/tecladopy.git
 ```
 
 ---
