@@ -38,7 +38,7 @@ O projeto transforma digitação em uma experiência visual futurista com efeito
 ## 1. Clone o projeto
 
 ```bash
-git https://github.com/juniordevti/tecladopy.git
+https://github.com/juniordevti/Teclado-Auxiliar-Motor.git
 ```
 
 ---
